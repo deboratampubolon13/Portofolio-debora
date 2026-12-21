@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Debora Febrianti Tampubolon | Portfolio</title>
+
+  <!-- Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <div class="nav-brand">debora<span>.</span></div>
+    <nav class="nav-menu">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#profile" class="nav-link">Profile</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Section 1: Hero -->
+  <section id="home" class="hero-section">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+
+    <div class="hero-container">
+      <h1 class="hero-title">
+        Hi, I'm <span class="highlight">Debora</span><br />
+        Febrianti Tampubolon
+      </h1>
+
+      <div class="typing-container">
+        <span id="typed-role"></span><span class="cursor">_</span>
+      </div>
+
+      <p class="hero-subtitle">
+        Diploma III Information Technology student at Institut Teknologi Del. Focused on system requirement analysis, quality assurance, and user interface design.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Projects <i class="fa-solid fa-arrow-right-long"></i></a>
+        <a href="assets/cv_debora_tampubolon.pdf" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Profile -->
+  <section id="profile" class="section">
+    <div class="section-header">
+      <span class="sub-title">GET TO KNOW ME</span>
+      <h2 class="section-title">About Profile</h2>
+    </div>
+
+    <div class="profile-card">
+      <div class="profile-visual">
+        <div class="image-wrapper">
+          <img src="assets/foto-debora.png" alt="Debora Febrianti Tampubolon" width="260" height="320" />
+          <div class="status-badge"><span class="dot"></span> Open for Internship</div>
+        </div>
+      </div>
+      <div class="profile-text">
+        <h3>Hello, I'm Debora</h3>
+        <p class="institution"><i class="fa-solid fa-graduation-cap"></i> Institut Teknologi Del — Diploma III in Information Technology (Semester 5)</p>
+        <p class="bio">
+          As an IT student, I have a strong passion for translating business needs into structured system solutions, ensuring application quality through thorough testing, and designing intuitive, user-friendly interfaces.
+        </p>
+        <p class="bio">
+          Experienced in collaborating within teams, conducting requirement gathering, creating system models (UML, Use Case, ERD), building interactive prototypes in Figma, and designing manual test case scenarios.
+        </p>
+        <div class="info-grid">
+          <div class="info-item"><i class="fa-solid fa-briefcase"></i> <span>Business Analyst</span></div>
+          <div class="info-item"><i class="fa-solid fa-circle-check"></i> <span>Quality Assurance</span></div>
+          <div class="info-item"><i class="fa-solid fa-compass-drafting"></i> <span>UI/UX Designer</span></div>
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i> <span>North Sumatra, Indonesia</span></div>
+        </div>
+        <a href="assets/cv_debora_tampubolon.pdf" target="_blank" class="btn btn-cv">
+          <i class="fa-solid fa-file-pdf"></i> Read My Full CV
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Projects -->
+  <section id="projects" class="section">
+    <div class="section-header">
+      <span class="sub-title">SELECTED WORKS</span>
+      <h2 class="section-title">My Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1: Ramos Badminton -->
+      <div class="project-card">
+        <div class="project-img-box">
+          <img src="assets/ramos-preview.png" alt="Ramos Badminton Center" />
+          <div class="project-badge">PA1 • Court Reservation</div>
+        </div>
+        <div class="project-info">
+          <h3>Ramos Badminton Center</h3>
+          <p class="project-roles">Business Analyst • Quality Assurance</p>
+          <p class="project-description">
+            A web-based badminton court reservation system designed to automate bookings, prevent schedule conflicts, and record transactions. Responsible for system modeling (UML, ERD) and creating manual test case scenarios.
+          </p>
+          <div class="project-tags">
+            <span>UML</span><span>ERD</span><span>Manual Testing</span><span>System Analysis</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/deboratampubolon13/PA1_10" target="_blank" class="btn-link">
+              <i class="fa-brands fa-github"></i> View GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Pardede Catering -->
+      <div class="project-card">
+        <div class="project-img-box">
+          <img src="assets/pardede-preview.png" alt="Pardede Catering" />
+          <div class="project-badge">PA2 • Ordering App</div>
+        </div>
+        <div class="project-info">
+          <h3>Pardede Catering</h3>
+          <p class="project-roles">UI/UX Design • Business Analyst</p>
+          <p class="project-description">
+            Designed a catering ordering system for customers (mobile) and administrators (web). Focused on requirement documentation, user flows, wireframing, interactive prototyping in Figma, and User Acceptance Testing (UAT).
+          </p>
+          <div class="project-tags">
+            <span>UI/UX</span><span>Figma</span><span>User Flow</span><span>UAT</span><span>Laravel</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/deboratampubolon13/PA2_05" target="_blank" class="btn-link">
+              <i class="fa-brands fa-github"></i> View GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Skills -->
+  <section id="skills" class="section">
+    <div class="section-header">
+      <span class="sub-title">EXPERTISE & TOOLS</span>
+      <h2 class="section-title">Skills & Competencies</h2>
+    </div>
+
+    <div class="skills-container">
+      <div class="skill-category-card">
+        <h4><i class="fa-solid fa-chart-line"></i> Business Analysis</h4>
+        <div class="skills-chips">
+          <span>Requirement Gathering</span>
+          <span>Use Case & UML</span>
+          <span>ERD Modeling</span>
+          <span>Business Process Modeling</span>
+          <span>System Documentation</span>
+        </div>
+      </div>
+
+      <div class="skill-category-card">
+        <h4><i class="fa-solid fa-circle-check"></i> Quality Assurance</h4>
+        <div class="skills-chips">
+          <span>Manual Testing</span>
+          <span>Test Case Design</span>
+          <span>Bug Tracking</span>
+          <span>UAT (User Acceptance Testing)</span>
+          <span>Black Box Testing</span>
+        </div>
+      </div>
+
+      <div class="skill-category-card">
+        <h4><i class="fa-solid fa-laptop-code"></i> Design & Technologies</h4>
+        <div class="skills-chips">
+          <span>Figma (UI/UX)</span>
+          <span>Draw.io</span>
+          <span>SQL (MySQL / PostgreSQL)</span>
+          <span>HTML & CSS</span>
+          <span>Laravel / PHP</span>
+          <span>Git & GitHub</span>
+          <span>Microsoft Excel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Contact -->
+  <section id="contact" class="section">
+    <div class="section-header">
+      <span class="sub-title">SAY HELLO</span>
+      <h2 class="section-title">Contact Me</h2>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-intro">
+        <h3>Let's Connect!</h3>
+        <p>Interested in discussing internship opportunities in Business Analysis, Quality Assurance, or UI/UX Design? Feel free to reach out through any of the channels below.</p>
+      </div>
+      <div class="contact-grid">
+        <a href="https://www.linkedin.com/in/debora-febrianti-tampubolon/details/skills/" target="_blank" class="contact-tile">
+          <div class="tile-icon linkedin"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div class="tile-content">
+            <span class="tile-label">LinkedIn</span>
+            <span class="tile-val">Debora Febrianti Tampubolon</span>
+          </div>
+        </a>
+
+        <a href="https://wa.me/6282273745906" target="_blank" class="contact-tile">
+          <div class="tile-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+          <div class="tile-content">
+            <span class="tile-label">WhatsApp</span>
+            <span class="tile-val">+62 822-7374-5906</span>
+          </div>
+        </a>
+
+        <a href="mailto:deboratampubolon1308@gmail.com" class="contact-tile">
+          <div class="tile-icon email"><i class="fa-solid fa-envelope"></i></div>
+          <div class="tile-content">
+            <span class="tile-label">Email</span>
+            <span class="tile-val">deboratampubolon1308@gmail.com</span>
+          </div>
+        </a>
+
+        <a href="https://instagram.com/_deboratampubolon" target="_blank" class="contact-tile">
+          <div class="tile-icon instagram"><i class="fa-brands fa-instagram"></i></div>
+          <div class="tile-content">
+            <span class="tile-label">Instagram</span>
+            <span class="tile-val">@_deboratampubolon</span>
+          </div>
+        </a>
+
+        <a href="https://github.com/deboratampubolon13" target="_blank" class="contact-tile">
+          <div class="tile-icon github"><i class="fa-brands fa-github"></i></div>
+          <div class="tile-content">
+            <span class="tile-label">GitHub</span>
+            <span class="tile-val">deboratampubolon13</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Debora Febrianti Tampubolon. Crafted with care.</p>
+  </footer>
+
+  <!-- Chat Button (Bottom Left) -->
+  <a href="mailto:deboratampubolon1308@gmail.com" class="chat-btn" title="Send Message">
+    <i class="fa-solid fa-message"></i>
+  </a>
+
+  <!-- Audio Player (Bottom Right) -->
+  <div class="audio-widget">
+    <audio id="music-track" loop>
+      <source src="assets/musik.mp3" type="audio/mpeg" />
+    </audio>
+    <div class="widget-visualizer">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <button id="music-toggle" class="music-toggle-btn" title="Play / Pause Music">
+      <i class="fa-solid fa-play"></i>
+    </button>
+    <div class="volume-box">
+      <i class="fa-solid fa-volume-low"></i>
+      <input type="range" id="vol-slider" min="0" max="1" step="0.05" value="0.4" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
